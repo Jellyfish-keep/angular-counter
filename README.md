@@ -1,10 +1,10 @@
 # Angular Counter
 
-[![Join the chat at https://gitter.im/indrimuska/angular-counter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/indrimuska/angular-counter?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://github.com/GeyzerMatos/angular-counter](https://badges.gitter.im/Join%20Chat.svg)](https://github.com/GeyzerMatos/angular-counter)
 
 **Angular Counter** is a *directive* to animate number increment/decrement.
 
-Check out the demo page at http://indrimuska.github.io/angular-counter.
+Check out the demo page at https://github.com/GeyzerMatos/angular-counter.
 
 ![Angular Counter](https://cloud.githubusercontent.com/assets/1561134/25781148/caaaec2e-3335-11e7-96cc-f23de5ccc272.gif)
 
@@ -20,7 +20,6 @@ Get **Angular Counter** from `npm`, `bower` or `git`:
 ```
   npm install angular-counter
 bower install angular-counter-animation
-  git clone   https://github.com/indrimuska/angular-counter.git 
 ```
 
 Update your HTML file:
@@ -52,7 +51,7 @@ var app = angular.module('MyApp', ['counter']);
 ```
 **INFO**: Animation starts every time the attribute `to` changes.
 
-**Directive examples:** http://plnkr.co/edit/d1KPDa?p=preview
+**Directive examples:**
 
 ## Service
 
@@ -70,4 +69,4 @@ step | `function` | Callback after each animation step.<br><small>Remember to `$
 finish | `function` | Callback at the end of the animation.
 
 ## License
-Copyright (c) 2015 Indri Muska. Licensed under the MIT license.
+Copyright (c) 2015 Geyzer Matos. Licensed under the MIT license.
